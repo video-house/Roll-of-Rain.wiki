@@ -8,7 +8,7 @@ They're organized into specific character themes, however this doesn't prevent y
 - **Cooldown**: 0
 - **Range (Ranged)**: 5
 
-Fire twice at an enemy for 2 x (1d4 + Base Damage) damage.
+Fire twice at an enemy for (1d6 + Base Damage) damage.
 
 ### Secondary: Phase Round
 - **Action Points**: 2
@@ -38,7 +38,7 @@ You unleash a barrage upon encroaching enemies. You deal bd6 damage in a [Line],
 - **Cooldown**: 0
 - **Range (Ranged)**: 5
 
-Quickly fire a seeking arrow at an enemy for (1d6 + Base Damage) damage. If your Stat Base is **Graceful**, you can move a single space after firing.
+Quickly fire a seeking arrow at an enemy for (1d4 + Base Damage) damage. If your Stat Base is **Graceful**, you can move a single space after firing.
 
 ### Secondary: Laser Glaive
 - **Action Points**: 2
