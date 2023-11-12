@@ -93,6 +93,35 @@ Unholstering your revolver with a braggart spin, you take aim at an enemy. You d
 
 # Mercenary
 
+### Primary: Laser Sword
+- **Action Points**: 1
+- **Cooldown**: 0
+- **Range (Melee)**: 1
+
+Swing your sword, dealing (1d6 + Base Damage). If you make three strikes within one round, your third strike reduces all Melee cooldowns by 1.
+
+### Secondary: Whirlwind
+- **Action Points**: 2
+- **Cooldown**: 2
+- **Range (Melee)**: 1 space burst
+
+You lunge forward up to 2 spaces, unleash a burst of attacks for (1d4 + Base Damage).
+
+### Utility: Blinding Assault
+- **Action Points**: 1
+- **Cooldown**: 5
+- **Range (Melee)**: 1
+- **Requirement**: Speed of atleast 5 spaces
+
+Dash forward 6 spaces. If at any point during this movement you enter an enemy's space, you deal (1d4 + Base Damage) damage to them.
+
+### Special: Eviscerate
+- **Action Points**: 3
+- **Cooldown**: 6
+- **Range (Melee)**: 1
+
+Dash to an enemy who is up to 6 spaces away. You deal bd8+1 damage to them and reduce all your Melee cooldowns by 1.
+
 # Artificer
 
 # Enforcer
