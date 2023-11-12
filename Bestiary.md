@@ -3,7 +3,7 @@
 - Maximum Health: 14 (+6/level)
 - Armor: 0 (+0.5/level)
 - Movement Speed: 5 spaces (+0/level)
-- Base Damage: 2 (+0.75/level)
+- Base Damage: 1 (+0.5/level)
 
 **Primary: Bite**
 
