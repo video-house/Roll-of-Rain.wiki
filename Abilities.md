@@ -126,6 +126,13 @@ Dash to an enemy who is up to 6 spaces away. You deal bd8+1 damage to them and r
 
 # Enforcer
 
+### Primary: Slug Shotgun
+- **Action Points**: 1
+- **Cooldown**: 0
+- **Range (Ranged)**: 4
+
+Fire in a line for (1d4 + Base Damage) damage.
+
 ### Secondary: Shield Slam
 - **Action Points**: 1 or Reaction
 - **Reaction Trigger**: You are in Protect and Serve's defensive stance and an enemy enters or exits your Line of Defense 
@@ -139,3 +146,10 @@ You smash your shield into an encroaching enemy, dealing (1d4 + Base Damage) and
 - **Cooldown**: 0
 
 You hunker down, taking a defensive stance. While in this Stance, your Armor increases by +2 and your Speed is reduced to 1 space. When starting your turn, declare 1x3 line infront of you. This is your Line of Defense. Any enemy ability that passes through this line is subject to your Armor's damage reduction, even if the target of the attack is an ally of yours. You can use Protect and Serve again to leave this stance.
+
+### Special: Crowd Control
+- **Action Points**: 2
+- **Cooldown**: 4
+- **Range (Ranged)**: 5
+
+Launch a stun grenade within this ability's Range. This grenade deals bd4 damage within a 3x3 space burst, stunning all non-boss enemies who take damage.
