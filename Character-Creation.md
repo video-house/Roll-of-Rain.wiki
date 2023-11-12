@@ -21,34 +21,34 @@ The following Stat Bases are avaliable:
 	- Base Damage: 2 (+0.5/level)
 
 - **Graceful**: 
-	Maximum Health: 10 (+7/level)
-	Armor: 0 (+0/level)
-	Movement Speed: 7 spaces (+0/level)
-	Base Damage: 2M (+0.45 /level) / 2R (+0.5/level)
+	- Maximum Health: 10 (+7/level)
+	- Armor: 0 (+0/level)
+	- Movement Speed: 7 spaces (+0/level)
+	- Base Damage: 2M (+0.45 /level) / 2R (+0.5/level)
 
 - **Hefty**: 
-	Maximum Health: 28 (+12/level)
-	Armor: 1 (+0.5/level)
-	Movement Speed: 3 spaces (+0/level)
-	Base Damage: 2 (+0.5/level)
+	- Maximum Health: 28 (+12/level)
+	- Armor: 1 (+0.5/level)
+	- Movement Speed: 3 spaces (+0/level)
+	- Base Damage: 2 (+0.5/level)
 
 - **Frontliner**: 
-	Maximum Health: 17 (+9/level)
-	Armor: 0 (+0.5/level)
-	Movement Speed: 5 spaces (+0/level)
-	Base Damage: 2 (+0.75/level)
+	- Maximum Health: 17 (+9/level)
+	- Armor: 0 (+0.5/level)
+	- Movement Speed: 5 spaces (+0/level)
+	- Base Damage: 2 (+0.75/level)
 
 - **Heavy Hitter**: 
-	Maximum Health: 23 (+11/level)
-	Armor: 0 (+0/level)
-	Movement Speed: 4 spaces (+0/level)
-	Base Damage: 3M (+0.5/level) / 1R (+0.6/level)
+	- Maximum Health: 23 (+11/level)
+	- Armor: 0 (+0/level)
+	- Movement Speed: 4 spaces (+0/level)
+	- Base Damage: 3M (+0.5/level) / 1R (+0.6/level)
 
 - **Backliner**: 
-	Maximum Health: 15 (+5/level)
-	Armor: 0 (+0/level)
-	Movement Speed: 5 spaces (+0/level)
-	Base Damage: 1M (+0.45 /level) / 3R (+0.45/level)
+	- Maximum Health: 15 (+5/level)
+	- Armor: 0 (+0/level)
+	- Movement Speed: 5 spaces (+0/level)
+	- Base Damage: 1M (+0.45 /level) / 3R (+0.45/level)
 
 Third, after determining your Stat Base, come Abilities. They're found in another document, but all abilities have the following:
 - **Type**: This determines the type of the Ability. There are four types: **Primary**, **Secondary**, **Utility** and **Special**. You can only have one of each ability.
