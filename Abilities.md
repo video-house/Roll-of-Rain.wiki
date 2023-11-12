@@ -38,7 +38,7 @@ You unleash a barrage upon encroaching enemies. You deal bd6 damage in a [Line],
 - **Cooldown**: 0
 - **Range (Ranged)**: 5
 
-Quickly fire a seeking arrow at an enemy for (1d4 + Base Damage) damage. Once per round, you can move a single space after firing.
+Quickly fire a seeking arrow at an enemy for (1d4 + Base Damage) damage. Once per round, you can move a single space after firing as part of this ability.
 
 ### Secondary: Laser Glaive
 - **Action Points**: 2
