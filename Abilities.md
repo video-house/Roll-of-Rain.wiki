@@ -31,3 +31,41 @@ You duck and roll, moving up to 3 spaces. If used as a Reaction, you also gain +
 
 You unleash a barrage upon encroaching enemies. You deal bd6 damage in a [Line], stunning all non-boss enemies who take damage.
 
+# Huntress
+
+### Primary: Strafe
+- **Action Points**: 1
+- **Cooldown**: 0
+- **Range (Ranged)**: 5
+
+Quickly fire a seeking arrow at an enemy for (1d6 + Base Damage) damage. If your Stat Base is **Graceful**, you can move a single space after firing.
+
+### Secondary: Laser Glaive
+- **Action Points**: 2
+- **Cooldown**: 3
+- **Range (Ranged)**: 6
+
+Throw out a glaive that bounces between enemies for (bd-1)6 damage. After hitting an enemy, the glaive bounces to another nearby enemy within 3 spaces of itself, hitting them for (bd-1)4 damage. The glaive can bounce up to 3 times.
+
+### Utility: Blink
+- **Action Points**: 2 or Reaction
+- **Reaction Trigger**: You are being targeted by a damaging ability.
+- **Cooldown**: 4
+- **Range**: 8
+
+You instantly teleport to a space within the ability's range. When used as a Reaction, if the movement from this ability would place you outside of the Range of the triggering ability, you avoid the damage entirely.
+
+### Special: Rain of Arrows
+- **Action Points**: 2
+- **Cooldown**: 4
+- **Range (Ranged)**: 4
+
+Quickly unleash a rain of arrows in a 3x3 space area within the ability's Range. Enemies in this area take (bd-1)d4 damage.
+
+# Bandit
+
+# Mercenary
+
+# Artificer
+
+# Enforcer
