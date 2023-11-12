@@ -15,10 +15,10 @@ Second, you must select your **Stat Base**. This determines the good and bad sta
 
 The following Stat Bases are avaliable:
 - **Jack of All Trades**: 
-	Maximum Health: 20 (+10/level)
-	Armor: 0 (+0/level)
-	Movement Speed: 5 spaces (+0/level)
-	Base Damage: 2 (+0.5/level)
+	- Maximum Health: 20 (+10/level)
+	- Armor: 0 (+0/level)
+	- Movement Speed: 5 spaces (+0/level)
+	- Base Damage: 2 (+0.5/level)
 
 - **Graceful**: 
 	Maximum Health: 10 (+7/level)
