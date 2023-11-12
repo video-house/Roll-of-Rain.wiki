@@ -125,3 +125,17 @@ Dash to an enemy who is up to 6 spaces away. You deal bd8+1 damage to them and r
 # Artificer
 
 # Enforcer
+
+### Secondary: Shield Slam
+- **Action Points**: 1 or Reaction
+- **Reaction Trigger**: You are in Protect and Serve's defensive stance and an enemy enters or exits your Line of Defense 
+- **Cooldown**: 2
+- **Range (Melee)**: 1
+
+You smash your shield into an encroaching enemy, dealing (1d4 + Base Damage) and knocking them back 1 space.
+
+### Utility: Protect and Serve
+- **Action Points**: 1
+- **Cooldown**: 0
+
+You hunker down, taking a defensive stance. While in this Stance, your Armor increases by +2 and your Speed is reduced to 1 space. When starting your turn, declare 1x3 line infront of you. This is your Line of Defense. Any enemy ability that passes through this line is subject to your Armor's damage reduction, even if the target of the attack is an ally of yours. You can use Protect and Serve again to leave this stance.
