@@ -64,6 +64,33 @@ Quickly unleash a rain of arrows in a 3x3 space area within the ability's Range.
 
 # Bandit
 
+### Primary: Blast
+- **Action Points**: 1
+- **Cooldown**: 0
+- **Range (Ranged)**: 3 square cone
+
+Fire a shotgun blast, dealing (1d4 + Base Damage).
+
+### Secondary: Serrated Dagger
+- **Action Points**: 2
+- **Cooldown**: 3
+- **Range (Melee)**: 1
+
+You lunge forward up to 2 spaces, and strike an enemy for 1d4 damage. After, the enemy takes Bleed damage equal to your Base Damage for 4 rounds.
+
+### Utility: Smoke Bomb
+- **Action Points**: 1
+- **Cooldown**: 4
+
+You throw down a distracting smokebomb and go invisible, becoming undetectable. Unless you make an attack, you uncloak at the start of your next turn.
+
+### Special: Lights Out
+- **Action Points**: 2
+- **Cooldown**: 5
+- **Range (Ranged)**: 6
+
+Unholstering your revolver with a braggart spin, you take aim at an enemy. You deal (1+bd10 damage). If this would kill your target, you reduce all Cooldowns by 3.
+
 # Mercenary
 
 # Artificer
