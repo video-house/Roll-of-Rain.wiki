@@ -1,4 +1,3 @@
-
 # Initiative:
 **Roll for Initiative**: This determines the order in which characters and creatures act during combat. At the start of combat, each participant rolls Initiative die. For players, this is a d6. For monsters, it's a d4 and for boss monsters, it's a d8. You add your Speed to your roll. Resolve any ties between players with a coin flip, but in the case of a player vs monster tie, the player goes first. 
 
