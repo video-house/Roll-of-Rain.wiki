@@ -13,7 +13,7 @@ Greater Wisp
 
 ***
 
-###Enemy Base
+### Enemy Base
 #### Stats
 - Tier: 1
 - Maximum Health: 10 (+5/level)
@@ -22,12 +22,19 @@ Greater Wisp
 - Movement Speed: 5 spaces (+0/level)
 - Base Damage: 3 (+0.66/level)
 
-### SECONDARY: ABILITY
+#### PRIMARY: ABILITY
 - **Action Points**: 1
 - **Cooldown**: 0
-- **Range (Ranged)**: 1
+- **Range (Melee)**: 1
 
 Deal damage for (1d6 + Base Damage) damage.
+
+#### SECONDARY: ABILITY
+- **Action Points**: 1
+- **Cooldown**: 0
+- **Range (Ranged)**: 5
+
+Deal damage for (1d4 + Base Damage) damage.
 
 
 ***
