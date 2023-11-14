@@ -1,3 +1,38 @@
+# List of Enemies
+
+Lemurian
+Elder Lemurian
+
+Beetle
+Sandcrab
+
+Stone Golem
+
+Wisp
+Greater Wisp
+
+***
+
+###Enemy Base
+#### Stats
+- Tier: 1
+- Maximum Health: 10 (+5/level)
+- Stun Threshold: 5 (+2.5/level)
+- Armor: 0 (+0/level)
+- Movement Speed: 5 spaces (+0/level)
+- Base Damage: 3 (+0.66/level)
+
+### SECONDARY: ABILITY
+- **Action Points**: 1
+- **Cooldown**: 0
+- **Range (Ranged)**: 1
+
+Deal damage for (1d6 + Base Damage) damage.
+
+
+***
+
+
 # Lemurian
 
 - Maximum Health: 14 (+6/level)
