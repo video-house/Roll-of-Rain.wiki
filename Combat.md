@@ -1,7 +1,7 @@
-Roll for Rain's combat is akin to much of the other TTRPG systems. It begins with **Rolling Initiative**, determining your place in the current combat's turn order. When your turn comes up, you regain your three Action Points, which you can spend to use your abilities, and your Reaction, a special action that you can take outside of your turn with a specific trigger. 
+Roll for Rain's combat is akin to much of the other TTRPG systems. It begins with **Rolling Initiative**, determining your place in the current combat's turn order. When your turn comes up, you regain your three Action Points, which you can spend to use your abilities, and your Reaction, a special action that you can take outside of your turn with a specific trigger. The goal is to take out your enemies before they do, by working together with your fellow survivors, and utilizing your toolkit of abilities.
 
 # Initiative
-When rolling initiative, each participant rolls Initiative die. For players, this is a d6. For monsters, it's a d4 and for boss monsters, it's a d8. You add your Speed to your roll. Resolve any ties between players with a coin flip, but in the case of a player vs monster tie, the player goes first. 
+When rolling initiative, you roll Initiative die, which for players is a d10 plus your Speed. Because you're facing many monsters at once, many of them can share a spot in initiative. Up to 3 monsters can share an Initiative spot. Non-boss monsters, roll a d8 for their Initiative Die, while boss monsters roll a d12. Resolve any ties between players with a coin flip, but in the case of a player vs monster tie, the player goes first. 
 
 # Actions
 On their turn, a character has three actions points to spend and a single reaction. You can spend these action points on moving, or your abilities picked during Character Creation.
