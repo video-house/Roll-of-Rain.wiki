@@ -1,12 +1,12 @@
 
 # Character Creation
 
-When making your character, first, you must give them a **Designation**. This can be a job title, or a descriptor of the most notable trait of the character. Usually, it's a one word title, but it has no word limit.
+When making your character, first, you must give them a **Designation**. This can be a job title, or a descriptor of the most notable trait of the character, and is ultimately how you will refer to them. Usually, it's a one word title, but it has no word limit.
 
 Examples: Commando, Enforcer, CHEF
 
 Second, you must select your **Stat Base**. This determines the good and bad stats of your character. Your stat base influences...
-- **Your Maximum Health**; At your most healthiest, this is the maximum amount of health you can have. Your health cannot go above this value, but some effects, like **Barrier** may give you temporary health.
+- **Your Maximum Health**; This is the maximum amount of health you can have. Your health cannot go above this value, but some effects, like **Barrier** may give you temporary health.
 - **Your Armor**; When you take damage, this is the amount you reduce it by before applying it to your health.
 - **Your Movement Speed**; This is the amount of spaces you can move in combat with a single Move action.
 - **Your Base Damage**; Your abilities use this number (rounded down) to determine the amount of die you need to roll for that ability's damage (displayed as bdX, where X is the side of the die, ex. bd6), or they add this value to the damage you deal. If there are multiple Base Damage listed, they are **ability type specific**. In this case, they'll be marked with an M or an R; These signify **Melee** and **Ranged** damage die.
